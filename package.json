@@ -1,0 +1,22 @@
+{
+  "name": "bank-management-system",
+  "version": "1.0.0",
+  "description": "Курсовая работа - Банковская информационная система",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "api": "node api/server.js"
+  },
+  "keywords": ["electron", "bank", "finance", "api", "desktop"],
+  "author": "muras",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}
